@@ -266,7 +266,7 @@
         "حين يحصل يوان على لعبة «الزراعة أون لاين»، أول لعبة واقع افتراضي كاملة الانغماس في العالم، يكتشف للمرة الأولى منذ سنوات معنى أن يقف ويمشي ويرى بعينيه. لكن رحلته داخل اللعبة لا تبدأ بداية عادية؛ إذ تكشف عملية تقييمه عن بنية جسدية نادرة وقوة روحية مذهلة.",
         "بين الطوائف والقارات والكائنات القوية وأسرار عالم الزراعة، يبدأ يوان رحلة قد تغيّر مصيره، وربما تتجاوز حدود اللعبة نفسها."
       ],
-      "count": 300,
+      "count": 304,
       "link": "novels/cultivation-online.html",
       "chapters": [
         {
@@ -1768,6 +1768,26 @@
           "number": 300,
           "title": "الفصل 300: إلقاء نظرة عن قرب على العالم الغامض",
           "url": "novels/cultivation-online-chapter-300.html"
+        },
+        {
+          "number": 301,
+          "title": "الفصل 301: هالة ملك روحي",
+          "url": "novels/cultivation-online-chapter-301.html"
+        },
+        {
+          "number": 302,
+          "title": "الفصل 302: مرة واحدة",
+          "url": "novels/cultivation-online-chapter-302.html"
+        },
+        {
+          "number": 303,
+          "title": "الفصل 303: توزيع الرموز",
+          "url": "novels/cultivation-online-chapter-303.html"
+        },
+        {
+          "number": 304,
+          "title": "الفصل 304: المصافحة",
+          "url": "novels/cultivation-online-chapter-304.html"
         }
       ]
     }
